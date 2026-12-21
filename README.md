@@ -91,6 +91,4 @@ python extra_tests.py \
 | `reasoning_probe.py` | BBH-derived causal/logical/navigation/math word problems |
 | `sweep.py` | Main sweep harness — evaluates different looped layer configs |
 
-## License
-
-MIT
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
